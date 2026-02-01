@@ -1,4 +1,5 @@
 @use '../../styles/tokens' as vars;
+@use '../../styles/mixins' as mix;
 
 .option-group {
   display: flex;
@@ -15,7 +16,7 @@
     letter-spacing: 1px;
     white-space: nowrap;
 
-    @media (max-width: 768px) {
+    @include mix.tablet-lg {
       display: none;
     }
   }
@@ -26,7 +27,7 @@
   }
 
   &--kids {
-    @media (max-width: 1126px) {
+    @include mix.desktop {
       .option-group__buttons {
         display: none;
       }
@@ -43,15 +44,15 @@
   position: relative;
   min-width: 120px;
 
-  @media (max-width: 768px) {
+  @include mix.tablet-lg {
     min-width: 100px;
   }
 
-  @media (max-width: 480px) {
+  @include mix.mobile-sm {
     max-width: 120px;
   }
 
-  @media (max-width: 400px) {
+  @include mix.mobile-xs {
     max-width: 95px;
     min-width: 80px;
   }
@@ -74,7 +75,7 @@
     width: 100%;
     text-transform: var(--text-transform-btn);
 
-    @media (max-width: 480px) {
+    @include mix.mobile-sm {
       font-size: 10px;
       padding: 6px 10px;
     }
@@ -123,7 +124,7 @@
       background: var(--background-btn-active);
       font-weight: vars.$font-weight-bold;
     }
-    @media (max-width: 480px) {
+    @include mix.mobile-sm {
       font-size: 10px;
       padding: 6px 10px;
     }
@@ -167,17 +168,17 @@
     }
   }
 
-  @media (max-width: 768px) {
+  @include mix.tablet-lg {
     padding: var(--padding-btn-option-sm);
     font-size: vars.$font-size-xs;
   }
 
-  @media (max-width: 480px) {
+  @include mix.mobile-sm {
     padding: var(--padding-btn-option-xs);
   }
 }
 
-@media (max-width: 1370px) {
+@include mix.desktop-xl {
   .option-btn {
     padding: var(--padding-btn-option-md);
   }

@@ -1,3 +1,5 @@
+@use '../../styles/mixins' as mix;
+
 .typing-game {
   width: 100%;
   cursor: text;
@@ -42,7 +44,7 @@
       text-shadow: 0 0 15px var(--glow-unfocused);
     }
 
-    @media (max-width: 480px) {
+    @include mix.mobile-sm {
       font-size: 18px;
     }
   }

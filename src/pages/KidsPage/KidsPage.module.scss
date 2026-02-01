@@ -1,4 +1,5 @@
 @use '../../styles/tokens' as vars;
+@use '../../styles/mixins' as mix;
 
 .kids-page {
   min-height: 100dvh;
@@ -10,6 +11,21 @@
   background-size: 30px 30px;
   overflow: hidden;
 
+  @include mix.desktop-lg {
+    padding: 30px 80px;
+  }
+
+  @include mix.desktop-sm {
+    padding: 32px 50px;
+  }
+
+  @include mix.tablet-lg {
+    padding: 30px 35px;
+  }
+
+  @include mix.mobile-sm {
+  }
+
   :focus-visible {
     outline: 4px dashed vars.$candy-blue;
     outline-offset: 4px;
@@ -19,6 +35,10 @@
   &__toolbar {
     width: 100%;
     max-width: 900px;
+
+    @include mix.desktop {
+      max-width: 800px;
+    }
   }
 
   &__stats {
@@ -30,6 +50,10 @@
     box-shadow: 8px 8px 0px vars.$candy-black;
     border-radius: 20px;
     margin-top: 30px;
+
+    @include mix.mobile-sm {
+      padding: 14px;
+    }
   }
 
   &__stat {
@@ -43,6 +67,18 @@
     font-size: 16px;
     color: vars.$candy-black;
     margin-bottom: 8px;
+
+    @include mix.desktop {
+      font-size: 14px;
+    }
+
+    @include mix.tablet-lg {
+      font-size: 12px;
+    }
+
+    @include mix.mobile-sm {
+      font-size: 10px;
+    }
   }
 
   &__value {
@@ -51,6 +87,18 @@
     color: vars.$candy-blue;
     -webkit-text-stroke: 1.5px vars.$candy-black;
     line-height: 1;
+
+    @include mix.desktop {
+      font-size: 50px;
+    }
+
+    @include mix.tablet-lg {
+      font-size: 40px;
+    }
+
+    @include mix.mobile-sm {
+      font-size: 32px;
+    }
   }
 
   &__config {
@@ -71,6 +119,18 @@
     box-shadow: 12px 12px 0px vars.$candy-yellow;
     border-radius: 30px;
     position: relative;
+
+    @include mix.desktop {
+      max-width: 800px;
+    }
+
+    @include mix.desktop-sm {
+      padding: 36px;
+    }
+
+    @include mix.mobile-sm {
+      padding: 24px;
+    }
   }
 
   &__btn-refresh {
@@ -86,6 +146,16 @@
     cursor: pointer;
     box-shadow: 5px 5px 0px vars.$candy-black;
     transition: all 0.1s;
+
+    @include mix.tablet-lg {
+      width: 70px;
+      height: 70px;
+    }
+
+    @include mix.mobile-sm {
+      width: 60px;
+      height: 60px;
+    }
 
     &:hover {
       transform: translate(-2px, -2px);
@@ -106,6 +176,16 @@
   &__btn-refresh-icon {
     width: 32px;
     height: 32px;
+
+    @include mix.tablet-lg {
+      width: 28px;
+      height: 28px;
+    }
+
+    @include mix.mobile-sm {
+      width: 24px;
+      height: 24px;
+    }
   }
 
   &__modal-icon {
@@ -123,96 +203,5 @@
 
   &__modal-icon--party-popper {
     color: var(--accent-color);
-  }
-}
-
-@media (max-width: 1186px) {
-  .kids-page {
-    padding: 30px 80px;
-  }
-}
-
-@media (max-width: 1126px) {
-  .kids-page {
-    &__main {
-      max-width: 800px;
-    }
-
-    &__toolbar {
-      max-width: 800px;
-    }
-
-    &__label {
-      font-size: 14px;
-    }
-
-    &__value {
-      font-size: 50px;
-    }
-  }
-}
-
-@media (max-width: 1060px) {
-  .kids-page {
-    padding: 32px 50px;
-
-    &__main {
-      padding: 36px;
-    }
-  }
-}
-
-@media (max-width: 768px) {
-  .kids-page {
-    padding: 30px 35px;
-
-    &__label {
-      font-size: 12px;
-    }
-
-    &__value {
-      font-size: 40px;
-    }
-
-    &__btn-refresh {
-      width: 70px;
-      height: 70px;
-    }
-
-    &__btn-refresh-icon {
-      width: 28px;
-      height: 28px;
-    }
-  }
-}
-
-@media (max-width: 480px) {
-  .kids-page {
-    padding: 20px 20px;
-
-    &__label {
-      font-size: 10px;
-    }
-
-    &__value {
-      font-size: 32px;
-    }
-
-    &__stats {
-      padding: 14px;
-    }
-
-    &__main {
-      padding: 24px;
-    }
-    &__btn-refresh {
-      width: 60px;
-      height: 60px;
-    }
-
-    &__btn-refresh-icon {
-      width: 24px;
-      height: 24px;
-    }
   }
 }

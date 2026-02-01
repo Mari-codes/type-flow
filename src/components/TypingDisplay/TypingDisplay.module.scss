@@ -1,4 +1,5 @@
 @use '../../styles/tokens' as vars;
+@use '../../styles/mixins' as mix;
 
 .typing-display {
   min-height: 144px;
@@ -9,11 +10,11 @@
     border-left: 2px solid transparent;
     font-size: vars.$font-size-2xl;
 
-    @media (max-width: 768px) {
+    @include mix.tablet-lg {
       font-size: vars.$font-size-xl;
     }
 
-    @media (max-width: 480px) {
+    @include mix.mobile-sm {
       font-size: vars.$font-size-lg;
     }
 

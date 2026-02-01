@@ -1,13 +1,21 @@
 @use '../../styles/tokens' as vars;
+@use '../../styles/mixins' as mix;
 
 .type-page {
   padding: 30px 100px;
-  min-height: 100vh;
-  min-height: 100svh;
+  min-height: 100dvh;
   display: flex;
   flex-direction: column;
   position: relative;
   overflow: hidden;
+
+  @include mix.desktop {
+    padding: 20px;
+  }
+
+  @include mix.tablet-lg {
+    padding: 16px;
+  }
 
   :global(button):focus-visible,
   button:focus-visible {
@@ -26,6 +34,20 @@
     gap: 10px;
     position: relative;
     z-index: 10;
+
+    @include mix.desktop {
+      flex-direction: row;
+      justify-content: center;
+    }
+
+    @include mix.tablet-lg {
+      padding: 30px 0;
+      gap: 8px;
+    }
+
+    @include mix.mobile-sm {
+      padding: 20px 0;
+    }
   }
 
   &__config,
@@ -75,11 +97,31 @@
   &__label {
     font-size: 20px;
     margin-right: 8px;
+
+    @include mix.tablet-lg {
+      font-size: 16px;
+    }
+
+    @include mix.mobile-sm {
+      font-size: 14px;
+    }
+
+    @include mix.mobile-xs {
+      font-size: 12px;
+    }
   }
 
   &__value {
     font-size: 24px;
     font-weight: 700;
+
+    @include mix.tablet-lg {
+      font-size: 18px;
+    }
+
+    @include mix.mobile-sm {
+      font-size: 16px;
+    }
   }
 
   &__btn-refresh {
@@ -122,6 +164,16 @@
     color: var(--btn-color-sub);
     transition: all 0.2s ease;
 
+    @include mix.desktop {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    @include mix.mobile-sm {
+      padding: 6px;
+    }
+
     &:hover {
       color: var(--btn-color-hover);
     }
@@ -152,11 +204,11 @@
   justify-content: center;
   background: rgba(0, 0, 0, 0.4);
 
-  @media (max-width: 768px) {
+  @include mix.tablet-lg {
     padding-top: 130px;
   }
 
-  @media (max-width: 480px) {
+  @include mix.mobile-sm {
     padding-top: 110px;
   }
 }
@@ -169,16 +221,16 @@
   padding: 26px;
   animation: modalIn 0.2s ease-out;
 
-  @media (max-width: 768px) {
+  @include mix.tablet-lg {
     max-width: 320px;
   }
 
-  @media (max-width: 480px) {
+  @include mix.mobile-sm {
     max-width: 280px;
     padding: 20px;
   }
 
-  @media (max-width: 400px) {
+  @include mix.mobile-xs {
     max-width: 250px;
   }
 
@@ -244,60 +296,16 @@
   }
 }
 
-@media (max-width: 1126px) {
+@include mix.desktop {
   .type-page {
-    padding: 20px;
-
-    &__toolbar {
-      flex-direction: row;
-      justify-content: center;
-    }
-
     &__config {
       display: none;
     }
-
-    &__config-btn {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
   }
 }
 
-@media (max-width: 768px) {
+@include mix.mobile-sm {
   .type-page {
-    padding: 16px;
-
-    &__toolbar {
-      padding: 30px 0;
-      gap: 8px;
-    }
-
-    &__label {
-      font-size: 16px;
-    }
-
-    &__value {
-      font-size: 18px;
-    }
-  }
-}
-
-@media (max-width: 480px) {
-  .type-page {
-    &__toolbar {
-      padding: 20px 0;
-    }
-
-    &__label {
-      font-size: 14px;
-    }
-
-    &__value {
-      font-size: 16px;
-    }
-
     &__stats {
       padding: 6px 12px;
     }
@@ -311,18 +319,6 @@
           height: 16px;
         }
       }
-    }
-
-    &__config-btn {
-      padding: 6px;
-    }
-  }
-}
-
-@media (max-width: 400px) {
-  .type-page {
-    &__label {
-      font-size: 12px;
     }
   }
 }

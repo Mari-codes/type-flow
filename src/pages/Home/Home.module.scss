@@ -1,4 +1,5 @@
 @use '../../styles/tokens' as vars;
+@use '../../styles/mixins' as mix;
 
 .home-split {
   display: flex;
@@ -6,6 +7,10 @@
   height: 100vh;
   height: 100svh;
   overflow: hidden;
+
+  @include mix.laptop {
+    flex-direction: column;
+  }
 
   &__side {
     flex: 1;
@@ -17,6 +22,11 @@
     cursor: pointer;
     text-decoration: none;
 
+    @include mix.laptop {
+      width: 100%;
+      border-right: none;
+    }
+
     &--kids {
       background-color: vars.$candy-white;
       background-image: radial-gradient(vars.$candy-black 1px, transparent 0);
@@ -24,6 +34,10 @@
       color: vars.$candy-black;
       border-right: 4px solid vars.$candy-black;
       font-family: vars.$font-baloo;
+
+      @include mix.laptop {
+        border-bottom: 4px solid vars.$candy-black;
+      }
 
       .home-split__title {
         color: vars.$candy-black;
@@ -55,6 +69,10 @@
         .home-split__button {
           transform: translate(-2px, -2px);
           box-shadow: 6px 6px 0px vars.$candy-black;
+        }
+
+        @include mix.laptop {
+          flex: 1.5;
         }
       }
 
@@ -145,76 +163,51 @@
     pointer-events: none;
     transition: all 0.3s ease;
 
+    @include mix.mobile-lg {
+      width: 150px;
+    }
+
+    @include mix.mobile {
+      width: 120px;
+    }
+
     &--1 {
       bottom: 15%;
       right: 15%;
       transform: rotate(15deg) scaleX(1);
+
+      @include mix.laptop {
+        bottom: 5%;
+        right: 10%;
+      }
+
+      @include mix.mobile-lg {
+        bottom: 5%;
+        right: 10%;
+      }
+
+      @include mix.mobile {
+        bottom: 5%;
+        right: 1%;
+      }
     }
 
     &--2 {
       top: 10%;
       left: 10%;
       transform: rotate(-15deg) scaleX(-1);
-    }
-  }
-}
 
-@media (max-width: 850px) {
-  .home-split {
-    flex-direction: column;
-    &__side {
-      width: 100%;
-      border-right: none;
-      &--kids {
-        border-bottom: 4px solid vars.$candy-black;
-      }
-      &:hover {
-        flex: 1.5;
-      }
-    }
-
-    &__bee {
-      &--1 {
-        bottom: 5%;
-        right: 10%;
-      }
-
-      &--2 {
+      @include mix.laptop {
         top: 5%;
         left: 10%;
       }
-    }
-  }
-}
 
-@media (max-width: 680px) {
-  .home-split {
-    &__bee {
-      width: 150px;
-
-      &--1 {
-        bottom: 5%;
-        right: 10%;
-      }
-
-      &--2 {
+      @include mix.mobile-lg {
         top: 15%;
         left: 5%;
       }
-    }
-  }
-}
 
-@media (max-width: 500px) {
-  .home-split {
-    &__bee {
-      width: 120px;
-
-      &--1 {
-        bottom: 5%;
-        right: 1%;
-      }
-      &--2 {
+      @include mix.mobile {
         top: 10%;
         left: 5%;
       }

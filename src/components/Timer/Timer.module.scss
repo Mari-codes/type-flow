@@ -1,3 +1,5 @@
+@use '../../styles/mixins' as mix;
+
 .timer {
   color: var(--accent-color);
 
@@ -12,28 +14,16 @@
     &--low {
       color: var(--timer-low);
     }
-  }
-}
 
-@media (max-width: 1126px) {
-  .timer {
-    &__value {
+    @include mix.desktop {
       font-size: var(--timer-font-size-md);
     }
-  }
-}
 
-@media (max-width: 768px) {
-  .timer {
-    &__value {
+    @include mix.tablet-lg {
       font-size: var(--timer-font-size-sm);
     }
-  }
-}
 
-@media (max-width: 480px) {
-  .timer {
-    &__value {
+    @include mix.mobile-sm {
       font-size: var(--timer-font-size-xs);
     }
   }
