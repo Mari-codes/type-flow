@@ -7,19 +7,15 @@
   z-index: 200;
 
   &__container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    @include mix.flex-center(row, space-between, center);
   }
 
   &__personalBest {
-    display: flex;
-    align-items: center;
+    @include mix.flex-center(row, flex-start, center);
   }
 
   &__bestContent {
-    display: flex;
-    align-items: center;
+    @include mix.flex-center(row, flex-start, center);
     gap: 10px;
 
     @include mix.tablet {
@@ -28,8 +24,7 @@
   }
 
   &__info {
-    display: flex;
-    justify-content: center;
+    @include mix.flex-center(row, center, center);
     gap: 6px;
     margin-right: 10px;
 
@@ -39,9 +34,8 @@
   }
 
   &__icon {
+    @include mix.flex-center(row, flex-start, center);
     color: var(--header-pb-icon);
-    display: flex;
-    align-items: center;
   }
 
   &__label {

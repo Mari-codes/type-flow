@@ -2,8 +2,7 @@
 @use '../../styles/mixins' as mix;
 
 .option-group {
-  display: flex;
-  align-items: center;
+  @include mix.flex-center(row, flex-start, center);
   gap: 12px;
   font-weight: var(--font-weight);
   position: relative;
@@ -58,6 +57,7 @@
   }
 
   &__header {
+    @include mix.flex-center(row, space-between, center);
     background: var(--background-btn-color);
     font-weight: 800;
     color: var(--btn-color-sub);
@@ -68,9 +68,6 @@
     cursor: pointer;
     font-size: vars.$font-size-sm;
     font-family: inherit;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
     gap: 10px;
     width: 100%;
     text-transform: var(--text-transform-btn);

@@ -1,12 +1,10 @@
 @use '../../styles/mixins' as mix;
 
 .results-modal {
+  @include mix.flex-center(row, center, center);
   position: fixed;
   inset: 0;
   z-index: 1000;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   background: var(--modal-overlay-bg);
   animation: fadeIn 0.3s ease-out;
 
@@ -95,8 +93,7 @@
   }
 
   &__stats {
-    display: flex;
-    justify-content: space-around;
+    @include mix.flex-center(row, space-around, center);
     gap: var(--modal-stats-gap);
     padding: 20px;
     margin: 40px 0;
@@ -176,9 +173,7 @@
   }
 
   &__btn-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    @include mix.flex-center;
     padding: 10px;
     background: transparent;
     border: none;

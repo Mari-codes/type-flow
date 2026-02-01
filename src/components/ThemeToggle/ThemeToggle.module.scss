@@ -17,11 +17,9 @@
   }
 
   &__trigger {
+    @include mix.flex-center;
     background: var(--trigger-bg);
     border: var(--trigger-border);
-    display: flex;
-    justify-content: center;
-    align-items: center;
     gap: 4px;
     padding: 6px 12px;
     border-radius: var(--trigger-radius);
@@ -85,6 +83,7 @@
   }
 
   &__option {
+    @include mix.flex-center(row, space-between, center);
     background: transparent;
     border: none;
     color: var(--text);
@@ -95,9 +94,6 @@
     font-size: var(--option-font-size);
     font-weight: var(--option-font-weight);
     text-transform: lowercase;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
     transition: all 0.2s ease;
 
     &:hover {

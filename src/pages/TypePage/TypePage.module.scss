@@ -125,9 +125,7 @@
   }
 
   &__btn-refresh {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    @include mix.flex-center;
     background: transparent;
     margin: 20px auto 0;
     border: none;
@@ -165,9 +163,7 @@
     transition: all 0.2s ease;
 
     @include mix.desktop {
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      @include mix.flex-center;
     }
 
     @include mix.mobile-sm {
