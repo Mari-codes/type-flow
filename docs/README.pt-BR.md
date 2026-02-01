@@ -2,7 +2,7 @@
 
 ## Leia este README em outros idiomas
 
-- [English](./README.md)
+- [English](../README.md)
 
 Um aplicativo completo de velocidade de digitação, desenvolvido como solução para um **Front End Mentor Hackathon**. Este projeto oferece duas experiências de usuário totalmente distintas: um ambiente minimalista e profissional para adultos e uma interface vibrante, em estilo "Cartoon Pop", para crianças.
 
