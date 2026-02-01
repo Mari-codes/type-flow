@@ -120,7 +120,7 @@ The biggest technical challenge and achievement was the **Data Theme Implementat
 
 
 ## Front End Mentor Hackathon
-This project was developed as a custom solution for the Type Speed Game challenge, focusing on UI versatility and clean code architecture.
+This project was developed as a custom solution for the Typing Speeding Game challenge, focusing on UI versatility and clean code architecture.
 
 ## Author
 

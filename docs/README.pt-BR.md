@@ -1,10 +1,10 @@
 # Bora - Jogo Adaptativo de Velocidade de Digitação
 
-## Leia este README em outros idiomas
+## Leia em outros idiomas
 
 - [English](../README.md)
 
-Um aplicativo completo de velocidade de digitação, desenvolvido como solução para um **Front End Mentor Hackathon**. Este projeto oferece duas experiências de usuário totalmente distintas: um ambiente minimalista e profissional para adultos e uma interface vibrante, em estilo "Cartoon Pop", para crianças.
+Um aplicativo completo de velocidade de digitação, desenvolvido como solução para o **Hackathon do Front End Mentor**. Este projeto oferece duas experiências de usuário totalmente distintas: um ambiente minimalista e profissional para adultos e uma interface vibrante, em estilo "Cartoon Pop", para crianças.
 
 > **Projeto desenvolvido para o Hackathon Internacional do Frontend Mentor**  
 > Selecionado como **Top 5 finalista** pelo fundador e pela equipe do Frontend Mentor e classificado em **2º lugar** após votação da comunidade.
@@ -115,7 +115,7 @@ O maior desafio técnico e conquista foi a **Implementação do Data Theme**.
 
 ## Front End Mentor Hackathon
 
-Este projeto foi desenvolvido como uma solução personalizada para o desafio Type Speed Game, com foco em versatilidade de UI e arquitetura de código limpa.
+Este projeto foi desenvolvido como uma solução personalizada para o desafio Typing Speeding Game, com foco em versatilidade de UI e arquitetura de código limpa.
 
 ## Autor
 
